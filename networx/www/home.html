@@ -1,0 +1,205 @@
+{% extends "templates/web.html" %}
+
+{% block title %}NETWORX - Empowering College Students{% endblock %}
+
+{% block head_include %}
+<meta name="description" content="Empowering college students with hackathons, entrepreneurship community, internships, study abroad programs, and networking opportunities.">
+<meta name="keywords" content="college students, hackathons, entrepreneurship, internships, study abroad, networking">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+
+<!-- Custom CSS -->
+<link rel="stylesheet" href="/assets/networx/css/home.css">
+{% endblock %}
+
+{% block page_content %}
+<!-- Header -->
+<header class="header" id="header">
+    <div class="container">
+        <div class="header-content">
+            <div class="logo">
+                <a href="#home">NETWORX</a>
+            </div>
+            
+            <nav class="navigation" id="navigation">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#community" class="nav-link">Community</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-cta">
+                <a href="/login" class="btn btn-primary">Login</a>
+            </div>
+            
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </div>
+</header>
+
+<!-- Hero Section -->
+<section class="hero-section" id="home">
+    <div class="container">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-headline">Empowering College Students with Limitless Opportunities</h1>
+                <p class="hero-subtitle">Join NETWORX to access hackathons, entrepreneurship communities, internships, study abroad programs, and networking opportunities that will transform your college experience.</p>
+                <div class="hero-cta">
+                    <a href="#" class="btn btn-primary">Get Started</a>
+                    <a href="#services" class="btn btn-secondary">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-illustration">
+                    <!-- SVG Illustration will be added via CSS -->
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Stats Section -->
+<section class="stats-section">
+    <div class="container">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <div class="stat-number">10K+</div>
+                <div class="stat-label">Students Connected</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">500+</div>
+                <div class="stat-label">Opportunities Created</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">50+</div>
+                <div class="stat-label">Partner Universities</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">95%</div>
+                <div class="stat-label">Success Rate</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Services Section -->
+<section class="services-section" id="services">
+    <div class="container">
+        <h2 class="section-title">Unlock Your Potential</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">💻</div>
+                <h3 class="service-title">Hackathons & Workshops</h3>
+                <p class="service-description">Participate in cutting-edge hackathons and skill-building workshops designed to enhance your technical abilities and innovation mindset.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🚀</div>
+                <h3 class="service-title">Entrepreneurship Community</h3>
+                <p class="service-description">Connect with like-minded innovators, access mentorship, and build the next generation of startups with our supportive entrepreneurship ecosystem.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">💼</div>
+                <h3 class="service-title">Internships & Careers</h3>
+                <p class="service-description">Access exclusive internship opportunities and career guidance from industry professionals to jumpstart your professional journey.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🌍</div>
+                <h3 class="service-title">Study Abroad Programs</h3>
+                <p class="service-description">Expand your horizons with curated international study programs that offer global perspectives and cross-cultural experiences.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🤝</div>
+                <h3 class="service-title">Networking Events</h3>
+                <p class="service-description">Build meaningful connections with peers, mentors, and industry leaders through our exclusive networking events and social activities.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">📚</div>
+                <h3 class="service-title">Learning Resources</h3>
+                <p class="service-description">Access comprehensive learning materials, courses, and resources to continuously develop your skills and knowledge base.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="testimonials-section">
+    <div class="container">
+        <h2 class="section-title">What Students Say</h2>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-quote">"NETWORX completely transformed my college experience. The hackathons helped me build real-world skills, and the networking events connected me with amazing mentors."</div>
+                <div class="testimonial-author">
+                    <div class="author-info">
+                        <div class="author-name">Sarah Chen</div>
+                        <div class="author-position">Computer Science Student, MIT</div>
+                    </div>
+                    <div class="testimonial-rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-quote">"The entrepreneurship community at NETWORX gave me the confidence and resources to launch my startup. The support system is incredible."</div>
+                <div class="testimonial-author">
+                    <div class="author-info">
+                        <div class="author-name">Marcus Johnson</div>
+                        <div class="author-position">Business Student, Stanford</div>
+                    </div>
+                    <div class="testimonial-rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-quote">"Thanks to NETWORX, I landed an amazing internship that led to my dream job. The career guidance was invaluable."</div>
+                <div class="testimonial-author">
+                    <div class="author-info">
+                        <div class="author-name">Priya Patel</div>
+                        <div class="author-position">Engineering Student, UC Berkeley</div>
+                    </div>
+                    <div class="testimonial-rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta-section">
+    <div class="container">
+        <div class="cta-content">
+            <h2 class="cta-title">Ready to Transform Your College Experience?</h2>
+            <p class="cta-subtitle">Join thousands of students who are already building their future with NETWORX</p>
+            <a href="#" class="btn btn-cta">Join NETWORX Today</a>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
+{% block script %}
+<script src="/assets/networx/js/home.js"></script>
+{% endblock %}
